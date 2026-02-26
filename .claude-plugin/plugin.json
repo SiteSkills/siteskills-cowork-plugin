@@ -1,0 +1,14 @@
+{
+  "name": "siteskills",
+  "version": "1.5.0",
+  "description": "Pre-mapped navigation skills for popular websites — eliminates screenshot-guess loops for caniuse.com, pub.dev, MDN, crates.io, PyPI, and Hacker News",
+  "author": {
+    "name": "SiteSkills",
+    "email": "hello@siteskills.ai",
+    "url": "https://siteskills.ai"
+  },
+  "homepage": "https://siteskills.ai",
+  "repository": "https://github.com/siteskills/siteskills-cowork-plugin",
+  "license": "MIT",
+  "keywords": ["browser-automation", "web-navigation", "ai-agent", "siteskills", "caniuse", "mdn", "pypi"]
+}
